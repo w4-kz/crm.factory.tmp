@@ -1,0 +1,24 @@
+Bitrix\Bizproc\BaseType\Value\Date::__set_state(array(
+   'timestamp' => 1576436400,
+   'offset' => 0,
+))
+'16.12.2019'
+
+Bitrix\Bizproc\BaseType\Value\Date::__set_state(array(
+   'timestamp' => 1576522800,
+   'offset' => 0,
+))
+'17.12.2019'
+
+Bitrix\Bizproc\BaseType\Value\DateTime::__set_state(array(
+   'timestamp' => 1575632825,
+   'offset' => 0,
+))
+'06.12.2019'
+
+Bitrix\Bizproc\BaseType\Value\Date::__set_state(array(
+   'timestamp' => 1565636400,
+   'offset' => 0,
+))
+'13.08.2019'
+
