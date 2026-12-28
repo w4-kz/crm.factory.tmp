@@ -1,0 +1,17 @@
+.w4a-stage-status-baloon{
+    background-color: #636b79;
+    color: #ffffff;
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 8px;
+    margin: 0 5px;
+    font-weight: normal;
+}
+.w4a-note-left{
+    width: 100%;
+    text-align: left;
+}
+.mpd-note-left{
+    width: 100%;
+    text-align: left;
+}

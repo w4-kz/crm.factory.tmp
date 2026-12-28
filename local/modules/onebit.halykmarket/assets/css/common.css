@@ -1,0 +1,157 @@
+.ui-btn.ui-btn-light-border.crm-client-find-btn {
+    margin-left: 15px;
+    padding: 0 12px 0 36px;
+    height: 27px;
+    background: rgba(255, 255, 255, .15);
+    font-size: 13px;
+    line-height: 25px;
+    font-family: var(--ui-font-family-secondary, var(--ui-font-family-open-sans));
+    font-weight: var(--ui-font-weight-semi-bold, 600);
+}
+
+.ui-btn.ui-btn-light-border.crm-client-find-btn:hover {
+    border-color: #69e040;
+    background: #34c940;
+    color: #fff;
+}
+
+.ui-btn.ui-btn-light-border.crm-client-find-btn:before {
+    /*content: '🔎︎';*/
+    /*content: '';
+    background: url(data:image/svg+xml;charset=US-ASCII,%3Csvg%20fill%3D%22%23ffffff%22%20height%3D%22200px%22%20width%3D%22200px%22%20version%3D%221.1%22%20id%3D%22Capa_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20viewBox%3D%220%200%20490.4%20490.4%22%20xml%3Aspace%3D%22preserve%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%20%3Cg%3E%20%3Cpath%20d%3D%22M484.1%2C454.796l-110.5-110.6c29.8-36.3%2C47.6-82.8%2C47.6-133.4c0-116.3-94.3-210.6-210.6-210.6S0%2C94.496%2C0%2C210.796%20s94.3%2C210.6%2C210.6%2C210.6c50.8%2C0%2C97.4-18%2C133.8-48l110.5%2C110.5c12.9%2C11.8%2C25%2C4.2%2C29.2%2C0C492.5%2C475.596%2C492.5%2C463.096%2C484.1%2C454.796z%20M41.1%2C210.796c0-93.6%2C75.9-169.5%2C169.5-169.5s169.6%2C75.9%2C169.6%2C169.5s-75.9%2C169.5-169.5%2C169.5S41.1%2C304.396%2C41.1%2C210.796z%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E);
+    position: absolute;
+    left: 12px;
+    top: 0px;
+    transition: .2s;
+    font-size: 15px;
+    font-weight: 800;*/
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    background: url(data:image/svg+xml;charset=US-ASCII,%3Csvg%20fill%3D%22%23ffffff%22%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20width%3D%2215px%22%20height%3D%2215px%22%20viewBox%3D%220%200%20100%20100%22%20enable-background%3D%22new%200%200%20100%20100%22%20xml%3Aspace%3D%22preserve%22%20stroke%3D%22%23ffffff%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%20%3Cg%3E%20%3Cpath%20d%3D%22M56.774%2C10.391c-17.679%2C0-32.001%2C14.329-32.001%2C32c0%2C6.044%2C1.676%2C11.695%2C4.588%2C16.517L13.846%2C74.423l0.054%2C0.054%20c-1.656%2C1.585-2.673%2C3.835-2.673%2C6.378c-0.001%2C4.913%2C3.913%2C8.755%2C8.821%2C8.754c2.507-0.001%2C4.749-1.004%2C6.349-2.636l0.039%2C0.039%20l16.008-16.009c4.312%2C2.163%2C9.176%2C3.388%2C14.33%2C3.388c17.68%2C0%2C31.999-14.327%2C31.999-32C88.773%2C24.72%2C74.453%2C10.391%2C56.774%2C10.391z%20M56.968%2C61.808c-11.05%2C0-20.001-8.954-20.001-20c0-11.044%2C8.951-20%2C20.001-20c11.05%2C0%2C19.999%2C8.955%2C19.999%2C20%20C76.968%2C52.854%2C68.018%2C61.808%2C56.968%2C61.808z%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E);
+    transition: .2s;
+}
+
+.ui-ctl-contact-find-inpt {
+    width: 100%;
+}
+
+.client-find-popup-content-block {/*ui-entity-editor-content-block*/
+    color: #424956;
+    word-break: break-all;
+    word-break: break-word;
+    font: 15px / 17px var(--ui-font-family-primary, var(--ui-font-family-helvetica));
+    position: relative;
+    margin: 0 0 15px;
+    transition: 220ms opacity linear;
+    box-sizing: border-box;
+}
+
+.client-find-popup-block-title { /*ui-entity-editor-block-title*/
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: justify;
+    margin-bottom: 5px;
+    color: #a3a9b1;
+    font: 12px / 14px var(--ui-font-family-primary, var(--ui-font-family-helvetica));
+    -webkit-box-pack: justify;
+    justify-content: space-between;
+}
+
+.halyk-order-crm-deal-link {
+    display: block;
+    padding-bottom: 7px;
+}
+
+.client-find-result-container {
+    margin-top: 25px;
+}
+
+.content-crm-find-contact-error-msg {
+    color: #f12e2e;
+    display: block;
+    margin: 10px 5px;
+}
+
+.content-crm-find-contact-desc-msg {
+    color: #c0c0c0;
+    display: block;
+    margin: 0px 5px 10px 5px;
+}
+
+.content-crm-find-contact-list-container {
+
+}
+
+.content-crm-find-contact-list-item {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: 1px solid #d9d9d9;
+    background: #e9fbe8;
+    margin-bottom: 5px;
+    cursor: pointer;
+    border-radius: 7px;
+    box-shadow: 0px 0px 3px 1px #00000014;
+}
+
+.content-crm-find-contact-list-item:hover, .content-crm-find-contact-list-item.item-create-new:hover,  .content-crm-find-contact-list-item.item-warning:hover {
+    border-color: #64e1ee;
+    background: #ccf4ff;
+}
+
+.content-crm-find-contact-list-item.item-warning {
+    background: #fbf9e8;
+}
+
+.content-crm-find-contact-list-item.item-create-new {
+    background: #e8f9fb;
+}
+
+.content-crm-find-contact-list-item-icon, .content-crm-find-contact-list-item-info, .content-crm-find-contact-list-item-addit {
+    padding: 5px;
+}
+
+.content-crm-find-contact-list-item .content-crm-find-contact-list-item-icon {
+    width: 60px;
+    border-right: 1px solid #d9d9d9;
+}
+
+.content-crm-find-contact-list-item-icon .contact-avatar, .content-crm-find-contact-list-item-icon .contact-create-icon {
+    display: block;
+    width: 30px;
+    height: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: auto;
+    border-radius: 100%;
+}
+
+.content-crm-find-contact-list-item-icon .contact-create-icon {
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20fill%3D%22%2367cbd7%22%20version%3D%221.1%22%20id%3D%22Capa_1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%20width%3D%2264px%22%20height%3D%2264px%22%20viewBox%3D%220%200%2045.402%2045.402%22%20xml%3Aspace%3D%22preserve%22%3E%3Cg%20id%3D%22SVGRepo_bgCarrier%22%20stroke-width%3D%220%22%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_tracerCarrier%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3C%2Fg%3E%3Cg%20id%3D%22SVGRepo_iconCarrier%22%3E%20%3Cg%3E%20%3Cpath%20d%3D%22M41.267%2C18.557H26.832V4.134C26.832%2C1.851%2C24.99%2C0%2C22.707%2C0c-2.283%2C0-4.124%2C1.851-4.124%2C4.135v14.432H4.141%20c-2.283%2C0-4.139%2C1.851-4.138%2C4.135c-0.001%2C1.141%2C0.46%2C2.187%2C1.207%2C2.934c0.748%2C0.749%2C1.78%2C1.222%2C2.92%2C1.222h14.453V41.27%20c0%2C1.142%2C0.453%2C2.176%2C1.201%2C2.922c0.748%2C0.748%2C1.777%2C1.211%2C2.919%2C1.211c2.282%2C0%2C4.129-1.851%2C4.129-4.133V26.857h14.435%20c2.283%2C0%2C4.134-1.867%2C4.133-4.15C45.399%2C20.425%2C43.548%2C18.557%2C41.267%2C18.557z%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E');
+    width: 25px;
+    height: 25px;
+    margin-top: 5px;
+}
+
+.content-crm-find-contact-list-item .content-crm-find-contact-list-item-info {
+    font-size: 12px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.content-crm-find-contact-list-item .content-crm-find-contact-list-item-addit {
+    color: #979797;
+    font-size: 10px;
+    line-height: 0.9;
+    width: 150px;
+    border-left: 1px solid #d9d9d9;
+}

@@ -1,0 +1,23 @@
+.hfs-test-users{
+    text-align: left;
+}
+.hfs-jira-access-token{
+    text-align: left;
+}
+.hfs-jira-access-token.warning{
+    color: #f12e2e;
+}
+.hfs-jira-access-token.success{
+    color: #269a0b;
+}
+#jira_edit_table textarea{width: 60%;}
+#jira_edit_table input{width: 60%;}
+#jira_edit_table input[name="jira[jira_crm_stages]"]{width: 80%;}
+
+#push_edit_table textarea{width: 80%;}
+#push_edit_table .hfs-push-example{
+    text-align: left;
+}
+.hfs-module-docs{
+    text-align: left;
+}
