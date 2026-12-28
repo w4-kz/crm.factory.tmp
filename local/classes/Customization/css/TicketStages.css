@@ -1,0 +1,14 @@
+/* Скрываем все стадии тикеты*/
+.ui-stageflow-stage {
+    display: none;
+}
+
+/* Показываем только стадию с id="final" тикеты*/
+.ui-stageflow-stage[data-stage-id="final"] {
+    display: block;
+}
+
+/* Скрываем запуск БП*/
+#crm_entity_bp_starter{
+    display: none;
+}

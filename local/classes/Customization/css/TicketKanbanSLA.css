@@ -1,0 +1,30 @@
+
+.hfs-ticket-sla-kanban-container{
+    border: 1px solid #cacaca;
+    border-radius: 9px;
+    padding: 5px;
+    background-color: #e7e7e7;
+}
+
+.hfs-ticket-sla-kanban-timer-title {
+    color: #0c0c0c;
+    float: left;
+}
+.hfs-ticket-sla-kanban-timer-value{
+    color: #0c0c0c;
+    font-weight: bold;
+    float: right;
+}
+.hfs-timer-achtung .hfs-ticket-sla-kanban-container{
+    background-color: #f36c47;
+    color: #ffffff;
+}
+.hfs-timer-achtung-green .hfs-ticket-sla-kanban-container{
+    background-color: #269a0b;
+}
+.hfs-timer-achtung-yellow .hfs-ticket-sla-kanban-container{
+    background-color: #f3d82e;
+}
+.hfs-timer-achtung-red .hfs-ticket-sla-kanban-container{
+    background-color: red;
+}

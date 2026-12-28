@@ -1,0 +1,17 @@
+/* Скрываем все стадии тикеты*/
+.ui-stageflow-stage {
+    display: none;
+}
+
+/* Показываем только стадию с id="170" тикеты КЦ*/
+.ui-stageflow-stage[data-stage-id="170"] {
+    display: block;
+}
+/* Показываем только стадию с id="171" тикеты B2B*/
+.ui-stageflow-stage[data-stage-id="171"] {
+    display: block;
+}
+/* Показываем только стадию с id="172" тикеты Logistic*/
+.ui-stageflow-stage[data-stage-id="172"] {
+    display: block;
+}

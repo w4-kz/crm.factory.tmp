@@ -1,0 +1,39 @@
+/*Сменить ответственного*/
+div[data-cid="ASSIGNED_BY_ID"] .crm-widget-employee-change{
+    display:none!important;
+}
+/*Воронки в Тикетах*/
+#crm-details-category-changer-container{
+    display: none;
+}
+/* Скрываем стадию on hold тикеты КЦ*/
+.ui-stageflow-stage[data-stage-id="149"] {
+    display: none;
+}
+/* Скрываем стадию on hold тикеты b2b*/
+.ui-stageflow-stage[data-stage-id="156"] {
+    display: none;
+}
+/* Скрываем стадию on hold тикеты logistic*/
+.ui-stageflow-stage[data-stage-id="161"] {
+    display: none;
+}
+/* Скрываем стадию on hold тикеты Бухгалтерия*/
+.ui-stageflow-stage[data-stage-id="206"] {
+    display: none;
+}
+/* Скрываем стадию on hold тикеты Юристы*/
+.ui-stageflow-stage[data-stage-id="211"] {
+    display: none;
+}
+/* Скрываем стадию on hold тикеты Маркетинг*/
+.ui-stageflow-stage[data-stage-id="216"] {
+    display: none;
+}
+/* Скрываем редактирование комментарии*/
+.crm-timeline__editable-text_content .crm-timeline__editable-text_text-edit-icon{
+    display: none;
+}
+.crm-timeline__card .crm-timeline__card-action .crm-timeline__card-action_menu .crm-timeline__card-action_menu-item:nth-child(2){
+    display: none;
+}

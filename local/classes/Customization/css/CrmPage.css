@@ -1,0 +1,18 @@
+/*Найти клиента*/
+#crm_client_find_popup{
+    display: inline-block;
+    margin-top: 1%;
+    margin-left: 0;
+}
+.crm-kanban-column-add-item-button{
+    display: none;
+}
+/* Стиль для ФИО в комментариях*/
+.hfs-comment-user-title {
+    font-size: 12px;
+    margin-right: 4px;
+}
+/* Редактирование в списке тикетов*/
+.main-grid-action-panel{
+    display: none;
+}

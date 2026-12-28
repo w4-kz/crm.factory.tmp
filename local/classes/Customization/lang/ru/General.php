@@ -1,0 +1,2 @@
+<?php
+$MESS["HR_WIDGET_TITLE"] = "HUMAN RESOURCES";

@@ -1,0 +1,23 @@
+/*footer Темы*/
+.air-footer__links .air-footer__link:nth-child(2){
+    display: none;
+}
+/*footer Печать*/
+.air-footer__links .air-footer__link:nth-child(3){
+    display: none;
+}
+/*Профиль тема, маски, пульс активности и тд*/
+.ui-popupcomponentmaker__content .ui-popupcomponentmaker__content--section:nth-child(n + 2):nth-child(-n + 3){
+    display: none;
+}
+/*Левое блок Настройки*/
+.menu-items-footer-inner .menu-settings{
+    display: none;
+}
+/*Левое меню кнопка еще*/
+.menu-items-body .menu-expand {
+    display: none;
+}
+#crm_client_find_popup{
+    display: none;
+}

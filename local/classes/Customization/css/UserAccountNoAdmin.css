@@ -1,0 +1,29 @@
+/*Кнопка изменить в профиле*/
+#intranet-user-profile_container .ui-entity-editor-header-actions{
+    display:none;
+}
+
+/*Кнопка сохранить в профиле*/
+.intranet-binding-menu-page .crm-section-control-active .ui-entity-section-control .ui-entity-section-control-edit-mode .ui-btn-success{
+    display: none;
+}
+
+/*Профиль: Мобильное приложение */
+.intranet-user-profile-column-left .intranet-user-profile-column-block .intranet-apps-widget{
+    display: none;
+}
+
+/*Профиль: сменить фон */
+.intranet-user-profile-bottom-controls .ui-btn-themes:nth-child(1){
+    display: none;
+}
+
+/*Профиль: Расширения, Пароли */
+.ui-side-panel-toolbar #uiToolbarContainer .ui-toolbar-right-buttons{
+    display: none;
+}
+
+/*Профиль: Контактная информация */
+#intranet-user-profile_container .ui-entity-editor-column-wrapper .ui-entity-editor-column-content .ui-entity-editor-section .ui-entity-editor-section-content-wrapper .ui-entity-editor-section-content{
+    pointer-events: none;
+}
